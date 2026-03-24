@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project simulates a second-order dynamic system in Python using Euler integration. The objective was to strengthen core controls and robotics programming fundamentals by analyzing system behavior under both nominal conditions and external disturbances.
+This project simulates a second-order dynamic system in Python with disturbance analysis and a data-driven prediction model, bridging classical control theory and machine learning. The objective was to strengthen core controls and robotics programming fundamentals by analyzing system behavior under both nominal conditions and external disturbances.
 
 The simulation is extended with a simple machine learning model that predicts the next system output from the current state and input. This creates a bridge between classical control systems and data-driven modeling, which is increasingly important in modern robotics and autonomous systems.
 
@@ -102,6 +102,11 @@ Where:
 * x_dot_k = current velocity
 * u_k = input
 * x_(k+1) = next output
+
+### Model Performance
+
+- Mean Squared Error (MSE): 0.000000
+- R² Score: 1.000000 
 
 ### Prediction Performance
 

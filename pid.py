@@ -1,3 +1,8 @@
+"""
+PID controller module (planned for Phase 2).
+
+This will be used for closed-loop control and disturbance rejection.
+"""
 class PIDController:
     def __init__(
         self,
