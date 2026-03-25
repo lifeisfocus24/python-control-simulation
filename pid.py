@@ -22,14 +22,18 @@ class PIDController:
         self.u_max = u_max
 
         self.integral = 0.0
-        self.prev_error = 0.0
+        self.prev_error = None
 
     def compute(self, setpoint: float, measurement: float) -> float:
         """
         Compute PID control input with saturation and simple anti-windup.
         """
         error = setpoint - measurement
-        derivative = (error - self.prev_error) / self.dt
+        
+        if self.prev_error is None:
+            derivative = 0.0
+        else:
+            derivative = (error - self.prev_error) / self.dt
 
         # Candidate integral update
         proposed_integral = self.integral + error * self.dt
